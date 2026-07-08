@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Space+Grotesk:wght@500;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+
+  --color-brand-bg: #0B1E3D;
+  --color-brand-card: #12294F;
+  --color-brand-primary: #2563EB;
+  --color-brand-gold: #C9A24B;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
